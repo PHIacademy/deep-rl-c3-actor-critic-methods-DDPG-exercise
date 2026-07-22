@@ -62,4 +62,4 @@ During environment interaction, **Ornstein-Uhlenbeck (OU) noise** is added to th
 
 ## Usage
 
-Open [`DDPG.ipynb`](DDPG.ipynb) and run all cells in order. Training progress (average score over the last 100 episodes) is printed every 100 episodes. After training, actor and critic weights are saved as [`checkpoint_actor.pth`](checkpoint_actor.pth) and [`checkpoint_critic.pth`](checkpoint_critic.pth) and can be reloaded to watch the trained agent.
+Open [`DDPG.ipynb`](DDPG.ipynb) and run all cells in order. Training progress (average score over the last 100 episodes) is printed every 100 episodes. After training, actor and critic weights are saved as `checkpoint_actor.pth` and `checkpoint_critic.pth` and can be reloaded to watch the trained agent.
