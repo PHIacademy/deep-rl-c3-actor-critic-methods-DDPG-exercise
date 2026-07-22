@@ -35,9 +35,9 @@ The actor is a fully connected network that maps a state vector to a **single de
 state (3,)  →  FC(400, ReLU)  →  FC(300, ReLU)  →  FC(action_size, tanh)
 ```
 
-The final `tanh` squashes the output into $[-1, 1]$, matching the Pendulum environment's normalized torque range. The caller in `act()` then clips the noise-augmented action to the same range.
+The final `tanh` squashes the output into `[-1, 1]`, matching the Pendulum environment's normalized torque range. The caller in `act()` then clips the noise-augmented action to the same range.
 
-Weight initialization uses $\text{Uniform}(-1/\sqrt{\text{fan\_in}},\ 1/\sqrt{\text{fan\_in}})$ for the first two layers and $\text{Uniform}(-3\times10^{-3},\ 3\times10^{-3})$ for the output layer — a small-range init for the last layer ensures the policy starts near zero, preventing large initial actions from destabilizing early training.
+Weight initialization uses `Uniform(-1/sqrt(fan_in), 1/sqrt(fan_in))` for the first two layers and `Uniform(-3e-3, 3e-3)` for the output layer — a small-range init for the last layer ensures the policy starts near zero, preventing large initial actions from destabilizing early training.
 
 ### Critic
 
