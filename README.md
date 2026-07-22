@@ -6,10 +6,10 @@ This repository contains an implementation of **DDPG (Deep Deterministic Policy 
 
 | File | Description |
 |---|---|
-| `DDPG.ipynb` | Jupyter notebook implementing and training the DDPG agent on Pendulum-v0. |
-| `ddpg_agent.py` | Agent class with the replay buffer, OUNoise, and soft-update logic. |
-| `model.py` | Neural network definitions for the Actor and Critic. |
-| `ddpg_explained.md` | Detailed walkthrough mapping the math of DDPG to the code, line by line. |
+| [`DDPG.ipynb`](DDPG.ipynb) | Jupyter notebook implementing and training the DDPG agent on Pendulum-v0. |
+| [`ddpg_agent.py`](ddpg_agent.py) | Agent class with the replay buffer, OUNoise, and soft-update logic. |
+| [`model.py`](model.py) | Neural network definitions for the Actor and Critic. |
+| [`ddpg_explained.md`](ddpg_explained.md) | Detailed walkthrough mapping the math of DDPG to the code, line by line. |
 
 ## About the Exercise
 
@@ -62,4 +62,4 @@ During environment interaction, **Ornstein-Uhlenbeck (OU) noise** is added to th
 
 ## Usage
 
-Open `DDPG.ipynb` and run all cells in order. Training progress (average score over the last 100 episodes) is printed every 100 episodes. After training, actor and critic weights are saved as `checkpoint_actor.pth` and `checkpoint_critic.pth` and can be reloaded to watch the trained agent.
+Open [`DDPG.ipynb`](DDPG.ipynb) and run all cells in order. Training progress (average score over the last 100 episodes) is printed every 100 episodes. After training, actor and critic weights are saved as [`checkpoint_actor.pth`](checkpoint_actor.pth) and [`checkpoint_critic.pth`](checkpoint_critic.pth) and can be reloaded to watch the trained agent.
